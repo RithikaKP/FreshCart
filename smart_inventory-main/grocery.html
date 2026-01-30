@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grocery Inventory</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <nav>
+        <a onclick="showPage('inventory')">Inventory</a>
+        <a onclick="showPage('add')">Add Item</a>
+        <a onclick="showPage('shopping')">Shopping List</a>
+        <a onclick="showPage('about')">About</a>
+    </nav>
+
+    <section id="inventory" class="active">
+        <h2>FreshCart</h2>
+
+        <div id="inventory-controls">
+            <input type="text" id="search-input" placeholder="Search by name" oninput="renderInventory()">
+            <button onclick="sortInventory('expiry')">Sort by Expiry</button>
+            <button onclick="sortInventory('quantity')">Sort by Quantity</button>
+        </div>
+
+        <div class="inventory-grid" id="inventory-grid"></div>
+    </section>
+
+    <section id="add">
+        <h2>Add / Edit Item</h2>
+        <div id="add-item-form">
+            <input type="text" id="item-name" placeholder="Enter Item Name" />
+            <input type="text" id="item-qty" placeholder="Enter Quantity" />
+            <select id="item-category">
+                <option>Dairy</option>
+                <option>Vegetables</option>
+                <option>Fruits</option>
+                <option>Grains</option>
+                <option>Other</option>
+            </select>
+            <input type="date" id="item-expiry" />
+            <button id="add-item-btn">Add Item</button>
+        </div>
+    </section>
+
+    <section id="shopping">
+        <h2>Auto-Generated Shopping List</h2>
+        <div id="shopping-list"></div>
+    </section>
+
+    <section id="about">
+        <div class="about-container">
+            <div class="about-header">
+                <h2>🥑 Smart Grocery Inventory</h2>
+                <p>Your personal assistant for a fresher, organized kitchen.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <span class="icon">📅</span>
+                    <h3>Expiry Tracking</h3>
+                    <p>Visual alerts (Red/Yellow/Green) help you use food before it goes bad.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">📉</span>
+                    <h3>Low Stock Alerts</h3>
+                    <p>Automatically flags items running low so you never run out of essentials.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="icon">📝</span>
+                    <h3>Auto Shopping List</h3>
+                    <p>Generates a shopping list based on what's missing or expired.</p>
+                </div>
+            </div>
+
+            <div class="about-footer">
+                <p>Designed to reduce food waste and save you time. 🌿</p>
+                <p>Version 1.0.0</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
