@@ -2,8 +2,11 @@
 
 A simple, intuitive web application to help you manage your grocery inventory, track expiry dates, and reduce food waste.
 
-![Version](https://img.shields.io/badge/version-1.0.0-blue)
-![License](https://img.shields.io/badge/license-MIT-green)
+## 🌐 Live Demo
+
+**[View Live Demo (Vercel) →](https://fresh-cart-six-lyart.vercel.app/)**
+
+**[View Live Demo (GitHub Pages) →](https://rithikakp.github.io/FreshCart/)**
 
 ## ✨ Features
 
@@ -26,30 +29,29 @@ A simple, intuitive web application to help you manage your grocery inventory, t
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/RithikaKP/FreshCart.git
+   git clone https://github.com/RithikaKP/FreshCart.git
 ```
 
 2. Navigate to the project directory:
 ```bash
-cd freshcart
+   cd FreshCart
 ```
 
 3. Open `grocery.html` in your web browser:
 ```bash
-# On Windows
-start grocery.html
+   # On Windows
+   start grocery.html
 
-# On macOS
-open grocery.html
+   # On macOS
+   open grocery.html
 
-# On Linux
-xdg-open grocery.html
+   # On Linux
+   xdg-open grocery.html
 ```
 
-Alternatively, you can simply double-click the `grocery.html` file.
+   Alternatively, you can simply double-click the `grocery.html` file.
 
 ## 📁 Project Structure
-
 ```
 freshcart/
 │
@@ -138,9 +140,22 @@ All data is stored locally in your browser. No data is sent to external servers,
 Contributions are welcome! Here's how you can help:
 
 1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
+
+2. Create a feature branch
+```bash
+   git checkout -b feature/AmazingFeature
+```
+
+3. Commit your changes
+```bash
+   git commit -m 'Add some AmazingFeature'
+```
+
+4. Push to the branch
+```bash
+   git push origin feature/AmazingFeature
+```
+
 5. Open a Pull Request
 
 ## 📝 Future Enhancements
